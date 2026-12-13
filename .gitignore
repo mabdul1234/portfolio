@@ -1,0 +1,6 @@
+node_modules
+.next
+.env*
+public/admin
+tina/__generated__
+*.log
